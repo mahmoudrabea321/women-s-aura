@@ -1,20 +1,42 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Aura Minimal Chic - Women's Accessories
 
-# Run and deploy your AI Studio app
+A modern, high-performance e-commerce platform UI featuring an elegant and intuitive design, seamless shopping experience, and a fully responsive layout.
 
-This contains everything you need to run your app locally.
+## 🚀 Live Demo
 
-View your app in AI Studio: https://ai.studio/apps/9bbe0c6d-ab76-4616-a2ce-b363ac0a2d47
+[Replace this with your live demo link]
 
-## Run Locally
+## 🛠️ Built With
 
-**Prerequisites:**  Node.js
+*   **[React](https://react.dev/)** - UI Framework
+*   **[TypeScript](https://www.typescriptlang.org/)** - Static Typing
+*   **[Tailwind CSS](https://tailwindcss.com/)** - Styling
+*   **[Framer Motion](https://motion.dev/)** - Smooth Animations
+*   **[Vite](https://vitejs.dev/)** - Build Tool
+*   **[Lucide React](https://lucide.dev/)** - Iconography
 
+## ✨ Features
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+*   **Elegant & Minimalist UI:** A clean, distraction-free design focused on products.
+*   **Smooth Animations:** Fluid transitions and micro-interactions powered by Framer Motion.
+*   **Responsive Design:** Fully optimized for mobile, tablet, and desktop viewing.
+*   **Shopping Cart functionality:** Add items, adjust quantities, and calculate totals in real-time.
+*   **Product Filtering & Details:** Browse by categories and view product specifics.
+
+## 💻 Running Locally
+
+1.  **Clone the repository**
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
+3.  **Start the development server:**
+    ```bash
+    npm run dev
+    ```
+
+## 👨‍💻 Developed By
+
+**Mahmoud Rabea**
+*   [Portfolio](https://mahmoud-rabea.netlify.app/)
+*   [LinkedIn](https://www.linkedin.com/in/mahmoud-rabea-456547259/)
