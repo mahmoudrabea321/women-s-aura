@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-brand-red: #E30613;
+  --color-brand-dark: #1A1A1A;
+  --color-brand-bg: #FFFFFF;
+  --color-brand-grey: #F5F5F5;
+  --color-brand-border: #EEEEEE;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg text-brand-dark font-sans antialiased;
+  }
+}
+
+.pixel-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+.pixel-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.pixel-scrollbar::-webkit-scrollbar-thumb {
+  background: #1A1A1A;
+}
